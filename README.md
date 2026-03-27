@@ -63,7 +63,7 @@ backend/
 ### 1️. Clone Repository
 
 ```
-git clone <your-repo-url>
+git clone https://github.com/sayyed-anas/ChainTech-Network-Task.git
 ```
 
 ### 2️. Install Dependencies
